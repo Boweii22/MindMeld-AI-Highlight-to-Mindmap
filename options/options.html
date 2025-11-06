@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>MindMeld - Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <h1>MindMeld Settings</h1>
+    
+    <div class="form-group">
+      <label for="gemini-api-key">Gemini API Key</label>
+      <div class="input-with-button">
+        <input type="password" id="gemini-api-key" placeholder="AIza...">
+        <button id="toggle-api-key" class="toggle-button">👁️</button>
+      </div>
+      <p class="help-text">
+        Get your API key from 
+        <a href="https://aistudio.google.com/app/apikey" target="_blank">Google AI Studio</a>.
+        Your key is stored locally and only sent to Google's servers.
+      </p>
+    </div>
+
+    <div class="form-group">
+      <label for="model">Model</label>
+      <select id="model">
+        <option value="gemini-2.5-flash">Gemini 2.5 Flash (Recommended) - Fast & Efficient</option>
+        <option value="gemini-2.5-pro">Gemini 2.5 Pro - Advanced Reasoning</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="temperature">Temperature: <span id="temperature-value">0.7</span></label>
+      <input type="range" id="temperature" min="0" max="1" step="0.1" value="0.7">
+      <p class="help-text">Higher values make the output more random, lower values make it more focused.</p>
+    </div>
+
+    <div class="form-group">
+      <label for="max-tokens">Max Tokens: <span id="max-tokens-value">1000</span></label>
+      <input type="range" id="max-tokens" min="100" max="4000" step="100" value="1000">
+      <p class="help-text">Maximum number of tokens to generate in the response.</p>
+    </div>
+
+    <div class="buttons">
+      <button id="save">Save</button>
+      <button id="reset">Reset to Defaults</button>
+    </div>
+
+    <div id="status" class="status"></div>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

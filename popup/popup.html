@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MindMeld - AI Mindmap</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="../libs/d3.min.js" defer></script>
+  <script src="popup.js" type="module" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>MindMeld</h1>
+      <div class="controls">
+        <button id="export-btn" title="Export Mindmap">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </button>
+        <button id="refresh-btn" title="Regenerate">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21.5 2v6h-6M2.5 22v-6h6M2 11.5a10 10 0 0 1 18-5M22 12.5a10 10 0 0 1-18 5"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div id="status">Analyzing text and generating mindmap...</div>
+    <div id="mindmap"></div>
+    <div id="error" class="hidden">
+      <p>⚠️ Error generating mindmap. Please try again.</p>
+    </div>
+  </div>
+</body>
+</html>
