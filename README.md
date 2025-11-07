@@ -1,4 +1,6 @@
 # MindMeld – AI Highlight-to-Mindmap
+<img width="1920" height="1440" alt="348shots_so" src="https://github.com/user-attachments/assets/ccacb70c-6d1a-48ba-9b97-945d50ce2881" />
+
 
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/your-extension-id-here?color=blue&label=Chrome%20Web%20Store)](https://chrome.google.com/webstore/detail/mindmeld-ai-highlight-to/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
